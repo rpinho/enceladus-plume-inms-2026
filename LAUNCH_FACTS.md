@@ -1,7 +1,7 @@
 # LAUNCH_FACTS.md — Verified Release Facts Sheet
 
 **Repository:** https://github.com/rpinho/enceladus-plume-inms-2026  
-**Zenodo DOI:** *(pending minting)*  
+**Zenodo DOI:** https://doi.org/10.5281/zenodo.25159210 (Concept DOI: `10.5281/zenodo.25159209`)  
 **Status:** Independent blind CLEAN_ROOM referee R2 `VERDICT: ACCEPT` (`REFEREE_R2.md`). Not externally peer-reviewed.  
 **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing performed by AI agents; numbers reproduced from a fresh clone. Not externally peer-reviewed.
 

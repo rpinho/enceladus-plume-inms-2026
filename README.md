@@ -1,5 +1,7 @@
 # Pre-Registered Blind Reanalysis of Cassini INMS Enceladus Plume Spectra (E2–E21)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25159210.svg)](https://doi.org/10.5281/zenodo.25159210)
+
 > **AI-Assistance & Review Disclosure:** Directed by Ricardo Pinho; analysis and independent blind `CLEAN_ROOM` refereeing performed by AI agents; numbers reproduced from a fresh clone. **Not externally peer-reviewed.**
 
 A strictly blinded, pre-registered reanalysis of public NASA PDS Cassini Ion and Neutral Mass Spectrometer (INMS) Level 1A mass spectra (`CO-S-INMS-3-L1A-U-V1.0`) across eight Enceladus flybys (`E2`, `E3`, `E5`, `E7`, `E14`, `E17`, `E18`, `E21`; `7.4–17.7 km/s`; 9 flyby/mode spectra).
@@ -53,6 +55,21 @@ python -m src.swarm_controls
 
 # 3. Download raw NASA PDS L1A CSVs (~773 MB) and reproduce all 9 real flyby spectra
 python -m src.unblind_real
+```
+
+## Citation
+
+```bibtex
+@software{pinho_2026_25159210,
+  author       = {Pinho, Ricardo},
+  title        = {{Pre-Registered Blind Reanalysis of Cassini INMS Enceladus Plume Mass Spectra (E2-E21): Ti-Wall H2 Artifact Separation, Trace-Gas Upper Limits, and Methanogenesis Disequilibrium}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25159210},
+  url          = {https://doi.org/10.5281/zenodo.25159210}
+}
 ```
 
 ## License
