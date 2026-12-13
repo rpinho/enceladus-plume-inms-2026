@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, protocol, or derived results, please cite it using these metadata."
+type: software
+title: "Pre-Registered Blind Reanalysis of Cassini INMS Enceladus Plume Mass Spectra (E2–E21): Ti-Wall H2 Artifact Separation, Trace-Gas Upper Limits, and Methanogenesis Disequilibrium"
+authors:
+  - family-names: "Pinho"
+    given-names: "Ricardo"
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+date-released: "2026-12-13"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/rpinho/enceladus-plume-inms-2026"
+keywords:
+  - Enceladus
+  - Cassini INMS
+  - planetary science
+  - astrobiology
+  - mass spectrometry
+  - methanogenesis
+  - open science
+abstract: >-
+  A pre-registered, strictly blinded reanalysis of public NASA PDS Cassini INMS Level 1A
+  mass spectra (CO-S-INMS-3-L1A-U-V1.0) across eight Enceladus flybys (E2, E3, E5, E7, E14,
+  E17, E18, E21; 7.4–17.7 km/s; 9 flyby/mode spectra). Directed by Ricardo Pinho; analysis
+  and independent blind CLEAN_ROOM refereeing performed by AI agents; numbers reproduced
+  from a fresh clone. Not externally peer-reviewed.
